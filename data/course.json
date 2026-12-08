@@ -1,0 +1,403 @@
+{
+ "version": 2,
+ "updated": "2026-12-08T07:54:00Z",
+ "note": "由教師模式自動維護（請勿手動改檔名）。visible=false 的教材學生看不到。",
+ "announcements": [
+  {
+   "id": "n-welcome",
+   "title": "歡迎來到課程網站",
+   "body": "教材會依進度陸續開放，請定期回到「教材中心」查看。",
+   "date": "2026-12-08T07:54:00Z",
+   "visible": true
+  }
+ ],
+ "sections": [
+  {
+   "id": "general",
+   "title": "📌 課程通用資料",
+   "short": "通用資料",
+   "cls": "kick",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-syllabus",
+     "key": "syllabus",
+     "type": "file",
+     "title": "授課大綱（週一班・個人報告制版）",
+     "desc": "本學期授課大綱，含評量方式與進度。",
+     "path": "downloads/syllabus.docx",
+     "fileName": "授課大綱_週一班_個人報告制版.docx",
+     "size": 25612,
+     "visible": true,
+     "created": "2026-12-08T07:54:00Z"
+    },
+    {
+     "id": "m-pack",
+     "key": "pack",
+     "type": "file",
+     "title": "完整範本包（zip）",
+     "desc": "全部週作業範本與期中期末報告範本。",
+     "path": "downloads/course-template-pack.zip",
+     "fileName": "課程範本包_週一班_週次版.zip",
+     "size": 221129,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w01",
+   "title": "第1週・2/15（一）　課程介紹、AI素養與提示詞基礎",
+   "short": "第1週 2/15",
+   "cls": "kick",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w01",
+     "key": "w01",
+     "type": "file",
+     "title": "第1週作業範本：課程介紹、AI素養與提示詞基礎",
+     "desc": "請另存為「第01週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W01_template.docx",
+     "fileName": "第01週_課程介紹AI素養與提示詞基礎.docx",
+     "size": 14426,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w02",
+   "title": "第2週・2/22（一）　行銷概論與市場觀察",
+   "short": "第2週 2/22",
+   "cls": "mkt",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w02",
+     "key": "w02",
+     "type": "file",
+     "title": "第2週作業範本：行銷概論與市場觀察",
+     "desc": "請另存為「第02週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W02_template.docx",
+     "fileName": "第02週_行銷概論與市場觀察.docx",
+     "size": 13218,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w03",
+   "title": "第3週・3/1（一）　放假",
+   "short": "第3週 放假",
+   "cls": "off",
+   "holiday": true,
+   "visible": true,
+   "materials": []
+  },
+  {
+   "id": "w04",
+   "title": "第4週・3/8（一）　顧客洞察與STP",
+   "short": "第4週 3/8",
+   "cls": "mkt",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w04",
+     "key": "w04",
+     "type": "file",
+     "title": "第4週作業範本：顧客洞察與STP",
+     "desc": "請另存為「第04週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W04_template.docx",
+     "fileName": "第04週_顧客洞察與STP.docx",
+     "size": 13623,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w05",
+   "title": "第5週・3/15（一）　價值主張與品牌視覺",
+   "short": "第5週 3/15",
+   "cls": "mkt",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w05",
+     "key": "w05",
+     "type": "file",
+     "title": "第5週作業範本：價值主張與品牌視覺",
+     "desc": "請另存為「第05週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W05_template.docx",
+     "fileName": "第05週_價值主張與品牌視覺.docx",
+     "size": 13605,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w06",
+   "title": "第6週・3/22（一）　數位行銷內容與社群經營",
+   "short": "第6週 3/22",
+   "cls": "mkt",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w06",
+     "key": "w06",
+     "type": "file",
+     "title": "第6週作業範本：數位行銷內容與社群經營",
+     "desc": "請另存為「第06週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W06_template.docx",
+     "fileName": "第06週_數位行銷內容與社群經營.docx",
+     "size": 13317,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w07",
+   "title": "第7週・3/29（一）　行銷組合與行銷計畫",
+   "short": "第7週 3/29",
+   "cls": "mkt",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w07",
+     "key": "w07",
+     "type": "file",
+     "title": "第7週作業範本：行銷組合與行銷計畫",
+     "desc": "請另存為「第07週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W07_template.docx",
+     "fileName": "第07週_行銷組合與行銷計畫.docx",
+     "size": 13505,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w08",
+   "title": "第8週・4/5（一）　放假",
+   "short": "第8週 放假",
+   "cls": "off",
+   "holiday": true,
+   "visible": true,
+   "materials": []
+  },
+  {
+   "id": "w09",
+   "title": "第9週・4/12（一）　期中報告彙整與繳交",
+   "short": "第9週 4/12",
+   "cls": "exam",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-midterm",
+     "key": "midterm",
+     "type": "file",
+     "title": "期中報告範本（第1–7週彙整）",
+     "desc": "期中報告_學號_姓名.docx",
+     "path": "downloads/reports/midterm_template.docx",
+     "fileName": "期中報告範本_第1-7週彙整.docx",
+     "size": 17090,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w10",
+   "title": "第10週・4/19（一）　從行銷到流通：通路概論",
+   "short": "第10週 4/19",
+   "cls": "dist",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w10",
+     "key": "w10",
+     "type": "file",
+     "title": "第10週作業範本：從行銷到流通：通路概論",
+     "desc": "請另存為「第10週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W10_template.docx",
+     "fileName": "第10週_從行銷到流通通路概論.docx",
+     "size": 13294,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w11",
+   "title": "第11週・4/26（一）　零售與電商通路實作",
+   "short": "第11週 4/26",
+   "cls": "dist",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w11",
+     "key": "w11",
+     "type": "file",
+     "title": "第11週作業範本：零售與電商通路實作",
+     "desc": "請另存為「第11週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W11_template.docx",
+     "fileName": "第11週_零售與電商通路實作.docx",
+     "size": 13235,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w12",
+   "title": "第12週・5/3（一）　通路價格與利潤結構",
+   "short": "第12週 5/3",
+   "cls": "dist",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w12",
+     "key": "w12",
+     "type": "file",
+     "title": "第12週作業範本：通路價格與利潤結構",
+     "desc": "請另存為「第12週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W12_template.docx",
+     "fileName": "第12週_通路價格與利潤結構.docx",
+     "size": 13193,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w13",
+   "title": "第13週・5/10（一）　通路經營與顧客關係",
+   "short": "第13週 5/10",
+   "cls": "dist",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w13",
+     "key": "w13",
+     "type": "file",
+     "title": "第13週作業範本：通路經營與顧客關係",
+     "desc": "請另存為「第13週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W13_template.docx",
+     "fileName": "第13週_通路經營與顧客關係.docx",
+     "size": 13703,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w14",
+   "title": "第14週・5/17（一）　從流通到物流：物流概論",
+   "short": "第14週 5/17",
+   "cls": "log",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w14",
+     "key": "w14",
+     "type": "file",
+     "title": "第14週作業範本：從流通到物流：物流概論",
+     "desc": "請另存為「第14週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W14_template.docx",
+     "fileName": "第14週_從流通到物流物流概論.docx",
+     "size": 13099,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w15",
+   "title": "第15週・5/24（一）　訂單履行、倉儲與配送",
+   "short": "第15週 5/24",
+   "cls": "log",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w15",
+     "key": "w15",
+     "type": "file",
+     "title": "第15週作業範本：訂單履行、倉儲與配送",
+     "desc": "請另存為「第15週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W15_template.docx",
+     "fileName": "第15週_訂單履行倉儲與配送.docx",
+     "size": 13423,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w16",
+   "title": "第16週・5/31（一）　物流成本、永續與逆物流",
+   "short": "第16週 5/31",
+   "cls": "log",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w16",
+     "key": "w16",
+     "type": "file",
+     "title": "第16週作業範本：物流成本、永續與逆物流",
+     "desc": "請另存為「第16週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W16_template.docx",
+     "fileName": "第16週_物流成本永續與逆物流.docx",
+     "size": 13557,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w17",
+   "title": "第17週・6/7（一）　專案整合：全鏈檢視與期末報告彙整",
+   "short": "第17週 6/7",
+   "cls": "exam",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w17",
+     "key": "w17",
+     "type": "file",
+     "title": "第17週作業範本：專案整合：全鏈檢視與期末報告彙整",
+     "desc": "請另存為「第17週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W17_template.docx",
+     "fileName": "第17週_專案整合全鏈檢視與期末報告彙整.docx",
+     "size": 14989,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  },
+  {
+   "id": "w18",
+   "title": "第18週・6/14（一）　期末報告定稿與學習回顧",
+   "short": "第18週 6/14",
+   "cls": "exam",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-final",
+     "key": "final",
+     "type": "file",
+     "title": "期末報告範本（第1–17週彙整）",
+     "desc": "期末報告_學號_姓名.docx",
+     "path": "downloads/reports/final_template.docx",
+     "fileName": "期末報告範本_第1-17週彙整.docx",
+     "size": 19897,
+     "visible": false,
+     "created": "2026-12-08T07:54:00Z"
+    }
+   ]
+  }
+ ]
+}
